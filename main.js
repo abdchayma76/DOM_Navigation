@@ -62,10 +62,10 @@ suivant.style.backgroundColor = "orange";
 // ==========================
 
 // 1. Sélectionner "Rome"
-let rome = document.getElementById("rome");
+const rome = document.getElementById("rome");
 
 // 2. Récupérer l’élément précédent
-let precedent = rome.previousElementSibling;
+const precedent = rome.previousElementSibling;
 
 // 3. Modifier la taille du texte
 precedent.style.fontSize = "30px";
